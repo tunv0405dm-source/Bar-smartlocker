@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bar.adela.com.vn/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bar.adela.com.vn/hero-nightlocker-bar.webp</image:loc>
+      <image:title>NightLocker × ADELA — Tủ Smart Locker cho Bar, Pub và Club</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bar.adela.com.vn/detail-coat-perfume.webp</image:loc>
+      <image:title>Ngăn treo áo vest và trạm xịt nước hoa tự động NightLocker ADELA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bar.adela.com.vn/detail-discreet-vending.webp</image:loc>
+      <image:title>Khách trải nghiệm mở tủ QR và Mini Vending kín đáo tại quầy bar</image:title>
+    </image:image>
   </url>
 </urlset>

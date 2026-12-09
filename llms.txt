@@ -1,0 +1,21 @@
+# NightLocker × ADELA — Smart Locker cho Bar, Pub & Club
+
+> Giải pháp tủ khóa thông minh 4 trong 1 dành riêng cho Bar, Pub, Lounge và Club tại Hà Nội & TP. Hồ Chí Minh, phát triển bởi Công ty Cổ phần ADELA Building (https://adela.com.vn/).
+
+## Thông số & Cấu hình chuẩn (1 tủ NightLocker — 8 ô)
+- **Giá trọn gói:** 30.000.000 VND / tủ (mua 1 lần, sở hữu vĩnh viễn)
+- **Phí bảo trì hàng tháng:** 0 VND
+- **Phí lắp đặt & cấu hình:** Miễn phí (thời gian hoàn tất 1–2 tuần)
+- **Phí cổng thanh toán QR:** 0,5% / giao dịch (tối thiểu 900 VND / giao dịch)
+- **Cấu trúc 8 ô trên 1 tủ:**
+  1. **6 ô gửi giữ đồ & treo áo quần cỡ L:** khóa điện tử QR/OTP, tích hợp móc treo vest/áo khoác chống nhăn, camera an ninh 24/7.
+  2. **1 ô Trạm xịt nước hoa tự động (Auto Dispenser):** thanh toán QR trong 15 giây, định lượng ~0,4 ml/lần xịt (1 chai 100 ml ≈ 250 lần xịt).
+  3. **1 ô Mini Vending tự động (30 slot):** bán kín đáo sản phẩm cá nhân (bao cao su, son môi, bông tẩy trang, băng vệ sinh, kẹo cao su, nước mắt nhân tạo), giao hàng trong 10 giây, không cần nhân viên trực.
+- **Hạ tầng phần mềm:** Backend Elmer đang vận hành 100+ điểm tủ ADELA, API mở, dashboard theo dõi doanh thu và tồn kho realtime.
+
+## Liên hệ
+- **Đơn vị sở hữu:** Công ty Cổ phần ADELA Building (MST: 0109853976)
+- **Website sản phẩm:** https://bar.adela.com.vn/
+- **Website công ty mẹ:** https://adela.com.vn/
+- **Email:** lienhe@adela.com.vn
+- **Khu vực triển khai:** Hà Nội & TP. Hồ Chí Minh
