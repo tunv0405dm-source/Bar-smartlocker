@@ -1,0 +1,5 @@
+Contact: mailto:marketing@adela.com.vn
+Expires: 2027-12-09T17:00:00.000Z
+Preferred-Languages: vi, en
+Canonical: https://bar.adela.com.vn/.well-known/security.txt
+Policy: https://bar.adela.com.vn/chinh-sach-bao-mat
