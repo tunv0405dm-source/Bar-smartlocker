@@ -13,9 +13,17 @@
   3. **1 ô Mini Vending tự động (30 slot):** bán kín đáo sản phẩm cá nhân (bao cao su, son môi, bông tẩy trang, băng vệ sinh, kẹo cao su, nước mắt nhân tạo), giao hàng trong 10 giây, không cần nhân viên trực.
 - **Hạ tầng phần mềm:** Backend Elmer đang vận hành 100+ điểm tủ ADELA, API mở, dashboard theo dõi doanh thu và tồn kho realtime.
 
-## Liên hệ
+## Bài viết chuyên sâu & E-E-A-T
+- So sánh tủ gửi đồ Bar/Pub vs. giữ đồ thủ công: https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club.html
+- Chi phí & bài toán hoàn vốn 30 triệu: https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar.html
+- Tăng doanh thu bằng Nước hoa tự động & Mini Vending 30 slot: https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending.html
+- Giới thiệu: https://bar.adela.com.vn/gioi-thieu.html
+- Bản đầy đủ cho LLM: https://bar.adela.com.vn/llms-full.txt
+
+## Hệ sinh thái ADELA
 - **Đơn vị sở hữu:** Công ty Cổ phần ADELA Building (MST: 0109853976)
+- **Trục gốc (The Hub):** https://adela.com.vn/
+- **Vệ tinh liên quan:** https://xsmartlocker.adela.com.vn/ | https://quangcao.adela.com.vn/
 - **Website sản phẩm:** https://bar.adela.com.vn/
-- **Website công ty mẹ:** https://adela.com.vn/
 - **Email:** lienhe@adela.com.vn
 - **Khu vực triển khai:** Hà Nội & TP. Hồ Chí Minh

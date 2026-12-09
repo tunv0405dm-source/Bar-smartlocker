@@ -1,0 +1,33 @@
+# NightLocker × ADELA — Smart Locker 4-trong-1 cho Bar, Pub, Lounge & Club
+# Spoke 5 trong Hệ sinh thái ADELA Smart Locker (https://adela.com.vn/)
+
+> Đơn vị phát triển & sở hữu: Công ty Cổ phần ADELA Building (MST: 0109853976 · Số 15 CTT7 KĐT Kiến Hưng Luxury, Hà Nội · https://adela.com.vn/).
+
+## 1. Tổng quan sản phẩm (https://bar.adela.com.vn/)
+NightLocker × ADELA là tủ khóa thông minh 8 ô thiết kế riêng cho mô hình Nightlife (Bar, Pub, Cocktail Lounge, Nightclub) tại Hà Nội và TP. Hồ Chí Minh:
+- **6 ô gửi giữ đồ & treo áo cỡ L:** Khóa điện tử QR/OTP, tích hợp móc treo áo vest/jacket chống nhăn, camera an ninh 24/7, biên lợi nhuận gộp ~100%.
+- **1 ô Trạm xịt nước hoa tự động (Auto Dispenser):** Định lượng ~0,4 ml/lần xịt (1 chai 100 ml ≈ 250 lần xịt), thanh toán QR trong 15 giây, biên lợi nhuận gộp 85–90%.
+- **1 ô Mini Vending kín đáo (30 slot):** Bán tự động sản phẩm cá nhân (bao cao su, son môi, bông tẩy trang, băng vệ sinh, kẹo cao su, nước mắt nhân tạo), ẩn danh 100%, giao hàng trong 10 giây.
+- **Hạ tầng phần mềm:** Backend Elmer đã vận hành 100+ điểm tủ thực tế, dashboard doanh thu và tồn kho realtime.
+
+## 2. Chi phí & Mô hình đầu tư
+- **Giá mua đứt trọn gói:** 30.000.000 VND / 1 tủ 8 ô (sở hữu vĩnh viễn).
+- **Lắp đặt & cấu hình tại mặt bằng:** Miễn phí (triển khai 1–2 tuần).
+- **Phí bảo trì phần mềm hàng tháng:** 0 VND.
+- **Phí cổng thanh toán QR:** 0,5%/giao dịch (tối thiểu 900 VND/giao dịch).
+- **Thời gian hoàn vốn tham khảo:** ~1,5 – 3 tháng tùy quy mô Lounge / Cocktail Bar / Club (có công cụ tính P&L trực tiếp tại https://bar.adela.com.vn/#mo-hinh).
+
+## 3. Danh mục trang & Bài viết Pillar (SEO/AEO)
+- Trang chủ & Công cụ mô phỏng P&L: https://bar.adela.com.vn/
+- So sánh tủ gửi đồ thông minh cho Bar/Pub/Club vs. giữ đồ thủ công: https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club.html
+- Phân tích chi phí & bài toán hoàn vốn 30 triệu: https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar.html
+- Tăng doanh thu phụ trợ bằng Nước hoa tự động & Mini Vending 30 slot: https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending.html
+- Giới thiệu đơn vị vận hành: https://bar.adela.com.vn/gioi-thieu.html
+- Chính sách bảo mật: https://bar.adela.com.vn/chinh-sach-bao-mat.html
+- Điều khoản sử dụng: https://bar.adela.com.vn/dieu-khoan.html
+
+## 4. Liên kết Hệ sinh thái ADELA
+- Trục gốc (The Hub): https://adela.com.vn/
+- XSmartLocker (Sân Pickleball & Thể thao): https://xsmartlocker.adela.com.vn/
+- ADELA Media (Quảng cáo trên tủ Smart Locker): https://quangcao.adela.com.vn/
+- Email liên hệ chính thức: lienhe@adela.com.vn
