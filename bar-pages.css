@@ -92,7 +92,7 @@ h1 {
 
 .hero-figure { margin-bottom: 34px; }
 .hero-figure img {
-  width: 100%; border-radius: 16px; border: 1px solid var(--brass-line);
+  width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--brass-line);
   aspect-ratio: 16 / 9; object-fit: cover;
 }
 .hero-figure figcaption {

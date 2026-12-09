@@ -242,6 +242,7 @@ button, input, select { font-family: inherit; }
   align-items: center;
   gap: 12px;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -274,7 +275,7 @@ button, input, select { font-family: inherit; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
   list-style: none;
 }
 
@@ -282,6 +283,7 @@ button, input, select { font-family: inherit; }
   font-size: 13.5px;
   font-weight: 500;
   color: var(--ink-soft);
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -486,6 +488,7 @@ section {
 
 .visual-frame img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
 }
@@ -859,6 +862,7 @@ section {
 
 .photo-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
@@ -1623,8 +1627,8 @@ section {
 /* ── REVEAL ── */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.65s ease, transform 0.65s ease;
+  transform: translateY(14px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
 }
 .reveal.visible { opacity: 1; transform: none; }
 
@@ -1634,12 +1638,6 @@ section {
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
   .pkg-card { position: static; }
-}
-
-@media (max-width: 768px) {
-  .wrap { padding: 0 18px; }
-  section { padding: 64px 0; }
-  .hero { padding: 36px 0 56px; }
   .nav-links {
     display: none;
     position: absolute;
@@ -1655,6 +1653,12 @@ section {
   }
   .nav-links.open { display: flex; }
   .menu-toggle { display: inline-flex; }
+}
+
+@media (max-width: 768px) {
+  .wrap { padding: 0 18px; }
+  section { padding: 64px 0; }
+  .hero { padding: 36px 0 56px; }
   .header-actions .btn { display: none; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .editorial-duo, .services-grid, .why-grid, .steps-grid, .preset-bar, .input-grid, .kpi-grid, .lf-row {
@@ -2393,7 +2397,7 @@ section {
             <input type="tel" class="lf-input" id="fPhone" placeholder="Số điện thoại / Zalo *" required>
           </div>
 
-          <input type="text" class="lf-input" id="fNote" placeholder="Ghi chú thêm (VD: dự kiến đặt 1–2 tủ, cần phối màu theo brand)">
+          <input type="text" class="lf-input" id="fNote" placeholder="Ghi chú thêm (VD: số lượng tủ, phối màu theo brand)">
 
           <div class="lf-actions">
             <button type="submit" class="btn btn-brass" style="flex:1;">Gửi yêu cầu qua Email →</button>
@@ -2450,7 +2454,7 @@ const obs = new IntersectionObserver(entries => {
       obs.unobserve(entry.target);
     }
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+}, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
 // 3. Interactive 8-Compartment Cabinet Blueprint
