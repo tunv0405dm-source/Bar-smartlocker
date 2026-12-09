@@ -6,53 +6,18 @@
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://bar.adela.com.vn/hero-nightlocker-bar.webp</image:loc>
-      <image:title>NightLocker × ADELA — Tủ Smart Locker cho Bar, Pub và Club</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://bar.adela.com.vn/detail-coat-perfume.webp</image:loc>
-      <image:title>Ngăn treo áo vest và trạm xịt nước hoa tự động NightLocker ADELA</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://bar.adela.com.vn/detail-discreet-vending.webp</image:loc>
-      <image:title>Khách trải nghiệm mở tủ QR và Mini Vending kín đáo tại quầy bar</image:title>
-    </image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/hero-nightlocker-bar.webp</image:loc><image:title>Tủ NightLocker ADELA sảnh cocktail bar</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/visual-qr-locker.webp</image:loc><image:title>Mở tủ gửi đồ QR NightLocker</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/detail-coat-perfume.webp</image:loc><image:title>Ô treo áo vest cỡ L chống nhăn NightLocker</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/visual-perfume-mist.webp</image:loc><image:title>Trạm xịt nước hoa tự động NightLocker</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/detail-discreet-vending.webp</image:loc><image:title>Mini Vending 30 slot kín đáo tại bar</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/visual-club-corridor.webp</image:loc><image:title>Hệ tủ NightLocker dọc hành lang nightclub</image:title></image:image>
+    <image:image><image:loc>https://bar.adela.com.vn/visual-dashboard-elmer.webp</image:loc><image:title>Dashboard quản trị doanh thu Elmer realtime</image:title></image:image>
   </url>
-  <url>
-    <loc>https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://bar.adela.com.vn/gioi-thieu</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bar.adela.com.vn/chinh-sach-bao-mat</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://bar.adela.com.vn/dieu-khoan</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
+  <url><loc>https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://bar.adela.com.vn/gioi-thieu</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bar.adela.com.vn/chinh-sach-bao-mat</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://bar.adela.com.vn/dieu-khoan</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
