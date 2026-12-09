@@ -923,25 +923,25 @@ section { padding: 76px 0; }
 
           <div class="calc-pane active" id="pane-storage">
             <div class="input-grid">
-              <div class="field"><label for="i1">Phí/lượt (đ)</label><input type="number" id="i1" value="30000" step="5000"></div>
-              <div class="field"><label for="i2">Lượt/ô/đêm</label><input type="number" id="i2" value="3" step="0.5"></div>
-              <div class="field"><label for="i3">Đêm/tháng</label><input type="number" id="i3" value="26" max="31"></div>
+              <div class="field"><label for="i1">Phí/lượt (đ)</label><input type="number" id="i1" value="30000" min="0" max="5000000" step="5000"></div>
+              <div class="field"><label for="i2">Lượt/ô/đêm</label><input type="number" id="i2" value="3" min="0" max="50" step="0.5"></div>
+              <div class="field"><label for="i3">Đêm/tháng</label><input type="number" id="i3" value="26" min="0" max="31"></div>
             </div>
           </div>
 
           <div class="calc-pane" id="pane-vending">
             <div class="input-grid">
-              <div class="field"><label for="i4">Giá nhập (đ)</label><input type="number" id="i4" value="20000" step="5000"></div>
-              <div class="field"><label for="i5">Giá bán (đ)</label><input type="number" id="i5" value="50000" step="5000"></div>
-              <div class="field"><label for="i6">SL/tháng</label><input type="number" id="i6" value="180" step="10"></div>
+              <div class="field"><label for="i4">Giá nhập (đ)</label><input type="number" id="i4" value="20000" min="0" max="5000000" step="5000"></div>
+              <div class="field"><label for="i5">Giá bán (đ)</label><input type="number" id="i5" value="50000" min="0" max="10000000" step="5000"></div>
+              <div class="field"><label for="i6">SL/tháng</label><input type="number" id="i6" value="180" min="0" max="50000" step="10"></div>
             </div>
           </div>
 
           <div class="calc-pane" id="pane-perfume">
             <div class="input-grid">
-              <div class="field"><label for="i7">Giá chai 100ml</label><input type="number" id="i7" value="500000" step="50000"></div>
-              <div class="field"><label for="i10">Giá/lần xịt</label><input type="number" id="i10" value="20000" step="5000"></div>
-              <div class="field"><label for="i11">Lần xịt/tháng</label><input type="number" id="i11" value="250" step="10"></div>
+              <div class="field"><label for="i7">Giá chai 100ml</label><input type="number" id="i7" value="500000" min="0" max="50000000" step="50000"></div>
+              <div class="field"><label for="i10">Giá/lần xịt</label><input type="number" id="i10" value="20000" min="0" max="500000" step="5000"></div>
+              <div class="field"><label for="i11">Lần xịt/tháng</label><input type="number" id="i11" value="250" min="0" max="50000" step="10"></div>
             </div>
             <input type="hidden" id="i8" value="100"><input type="hidden" id="i9" value="0.4">
           </div>
@@ -998,19 +998,20 @@ section { padding: 76px 0; }
           <h3>Nhận khảo sát &amp; báo giá</h3>
           <p class="sub">Trực tiếp từ Công ty CP ADELA Building · <a href="mailto:lienhe@adela.com.vn" id="directMailLink" style="color:var(--brass-hi);">lienhe@adela.com.vn</a></p>
 
-          <form class="lead-form" id="leadForm">
-            <input type="text" class="lf-input" id="fVenue" placeholder="Tên Bar / Pub / Lounge *" required>
+          <form class="lead-form" id="leadForm" autocomplete="on">
+            <input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" maxlength="100" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;">
+            <input type="text" class="lf-input" id="fVenue" name="venue" maxlength="120" placeholder="Tên Bar / Pub / Lounge *" required>
             <div class="lf-row">
-              <select class="lf-input" id="fCity" aria-label="Khu vực">
+              <select class="lf-input" id="fCity" name="city" aria-label="Khu vực">
                 <option value="Hà Nội">Hà Nội</option>
                 <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
                 <option value="Tỉnh/TP khác">Tỉnh/TP khác</option>
               </select>
-              <input type="tel" class="lf-input" id="fPhone" placeholder="Số điện thoại / Zalo *" required>
+              <input type="tel" class="lf-input" id="fPhone" name="phone" maxlength="24" inputmode="tel" placeholder="Số điện thoại / Zalo *" required>
             </div>
-            <input type="text" class="lf-input" id="fNote" placeholder="Ghi chú (số lượng tủ, màu sắc theo brand)">
+            <input type="text" class="lf-input" id="fNote" name="note" maxlength="300" placeholder="Ghi chú (số lượng tủ, màu sắc theo brand)">
             <div class="lf-actions">
-              <button type="submit" class="btn btn-brass" style="flex:1;">Gửi yêu cầu ngay →</button>
+              <button type="submit" class="btn btn-brass" id="leadSubmitBtn" style="flex:1;">Gửi yêu cầu ngay →</button>
               <button type="button" class="btn btn-ghost" id="copyBriefBtn">Sao chép tóm tắt</button>
             </div>
             <div class="lf-status" id="lfStatus" role="status" aria-live="polite"></div>
@@ -1042,9 +1043,9 @@ section { padding: 76px 0; }
     <div class="footer-eco">
       <strong style="font-size:11.5px;text-transform:uppercase;letter-spacing:0.14em;color:var(--brass);">Giải pháp thuộc hệ sinh thái ADELA</strong>
       <div class="footer-links">
-        <a href="https://adela.com.vn/" target="_blank" rel="noopener">ADELA Smart Locker</a>
-        <a href="https://xsmartlocker.adela.com.vn/" target="_blank" rel="noopener">XSmartLocker (Pickleball)</a>
-        <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener">ADELA Media (Quảng cáo)</a>
+        <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">ADELA Smart Locker</a>
+        <a href="https://xsmartlocker.adela.com.vn/" target="_blank" rel="noopener noreferrer">XSmartLocker (Pickleball)</a>
+        <a href="https://quangcao.adela.com.vn/" target="_blank" rel="noopener noreferrer">ADELA Media (Quảng cáo)</a>
       </div>
     </div>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;">
@@ -1141,32 +1142,67 @@ document.querySelectorAll('#mo-hinh input[type="number"]').forEach(inp => {
 pnlCalc();
 
 const LEAD_WEBHOOK_URL = '';
+const LEAD_COOLDOWN_MS = 20000;
+let lastLeadSubmitTs = 0;
+
+function getLastSubmitTs() {
+  try {
+    const saved = parseInt(localStorage.getItem('nl_lead_last_ts') || '0', 10) || 0;
+    return Math.max(lastLeadSubmitTs, saved);
+  } catch (_) { return lastLeadSubmitTs; }
+}
+function markSubmitTs(ts) {
+  lastLeadSubmitTs = ts;
+  try { localStorage.setItem('nl_lead_last_ts', String(ts)); } catch (_) {}
+}
+
 function buildLeadText() {
-  const venue = (document.getElementById('fVenue').value || '').trim();
+  const venue = (document.getElementById('fVenue').value || '').trim().slice(0, 120);
   const city = document.getElementById('fCity').value;
-  const phone = (document.getElementById('fPhone').value || '').trim();
-  const note = (document.getElementById('fNote').value || '').trim();
+  const phone = (document.getElementById('fPhone').value || '').trim().slice(0, 24);
+  const note = (document.getElementById('fNote').value || '').trim().slice(0, 300);
   return `Yêu cầu khảo sát NightLocker (30tr):\n- Bar/Pub: ${venue}\n- Khu vực: ${city}\n- SĐT/Zalo: ${phone}${note ? '\n- Ghi chú: ' + note : ''}\n- P&L: ${latestPnlSummary}`;
 }
 
 document.getElementById('leadForm').addEventListener('submit', async e => {
   e.preventDefault();
-  const venue = document.getElementById('fVenue').value.trim();
-  const city = document.getElementById('fCity').value;
-  const phone = document.getElementById('fPhone').value.trim();
-  const note = document.getElementById('fNote').value.trim();
   const st = document.getElementById('lfStatus');
+  const hp = (document.getElementById('fWebsite')?.value || '').trim();
+  if (hp) {
+    st.textContent = 'Đã ghi nhận yêu cầu.';
+    return;
+  }
+  const now = Date.now();
+  const remain = LEAD_COOLDOWN_MS - (now - getLastSubmitTs());
+  if (remain > 0) {
+    st.textContent = `Vui lòng chờ ${Math.ceil(remain / 1000)} giây trước khi gửi yêu cầu tiếp theo.`;
+    return;
+  }
+  const venue = document.getElementById('fVenue').value.trim().slice(0, 120);
+  const city = document.getElementById('fCity').value;
+  const phone = document.getElementById('fPhone').value.trim().slice(0, 24);
+  const note = document.getElementById('fNote').value.trim().slice(0, 300);
+  const digits = phone.replace(/\D/g, '');
+  if (digits.length < 8 || digits.length > 15) {
+    st.textContent = 'Vui lòng nhập số điện thoại hợp lệ (8–15 chữ số).';
+    return;
+  }
+  markSubmitTs(now);
+  const submitBtn = document.getElementById('leadSubmitBtn');
+  if (submitBtn) submitBtn.disabled = true;
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'contact_form', event_label: city });
   if (LEAD_WEBHOOK_URL) {
     try {
       await fetch(LEAD_WEBHOOK_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ partner_name: `${venue} (${city})`, phone, description: `${note} | ${latestPnlSummary}`, utm_source: 'bar.adela.com.vn' }) });
       st.textContent = 'Đã gửi yêu cầu thành công! ADELA sẽ liên hệ sớm.';
       e.target.reset();
+      if (submitBtn) setTimeout(() => { submitBtn.disabled = false; }, 3000);
       return;
     } catch (_) {}
   }
   window.location.href = `mailto:lienhe@adela.com.vn?subject=${encodeURIComponent('[NightLocker] Báo giá — ' + venue)}&body=${encodeURIComponent(buildLeadText())}`;
   st.textContent = 'Đã mở ứng dụng email gửi về lienhe@adela.com.vn.';
+  if (submitBtn) setTimeout(() => { submitBtn.disabled = false; }, 3000);
 });
 
 document.getElementById('copyBriefBtn').addEventListener('click', async () => {

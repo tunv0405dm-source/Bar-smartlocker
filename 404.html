@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Không tìm thấy trang | NightLocker × ADELA</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #080706;
+  --card: #151310;
+  --ink: #F5F0E7;
+  --soft: #C8BFAF;
+  --brass: #D6B884;
+  --brass-hi: #EED8AE;
+  --line: rgba(214, 184, 132, 0.26);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(ellipse 65% 45% at 50% 10%, rgba(214, 184, 132, 0.10), transparent 65%), var(--bg);
+  color: var(--ink);
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.box {
+  width: 100%;
+  max-width: 520px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 44px 36px;
+  text-align: center;
+}
+.logo { height: 26px; width: auto; margin: 0 auto 24px; filter: brightness(1.08); }
+.code {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--brass-hi);
+  margin-bottom: 12px;
+}
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+p { font-size: 14.5px; color: var(--soft); line-height: 1.65; margin-bottom: 28px; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+.btn-brass {
+  background: linear-gradient(135deg, var(--brass-hi), var(--brass));
+  color: #120E08;
+}
+.btn-ghost {
+  background: rgba(245, 240, 231, 0.04);
+  color: var(--ink);
+  border-color: var(--line);
+}
+</style>
+</head>
+<body>
+  <main class="box">
+    <img src="/adela-logo.webp" alt="ADELA" class="logo" width="84" height="26">
+    <div class="code">404</div>
+    <h1>Đường dẫn không tồn tại</h1>
+    <p>Trang bạn tìm kiếm đã được di chuyển hoặc không có trên hệ thống NightLocker × ADELA.</p>
+    <div class="actions">
+      <a href="/" class="btn btn-brass">Về trang chủ →</a>
+      <a href="/tin-tuc" class="btn btn-ghost">Xem Kiến thức Bar</a>
+    </div>
+  </main>
+</body>
+</html>
