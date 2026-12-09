@@ -1,0 +1,3 @@
+# Canonical redirect from Cloudflare Pages mirror to custom domain
+https://adela-bar-smartlocker.pages.dev/* https://bar.adela.com.vn/:splat 301!
+http://adela-bar-smartlocker.pages.dev/* https://bar.adela.com.vn/:splat 301!
