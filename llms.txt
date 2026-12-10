@@ -14,10 +14,12 @@
 - **Hạ tầng phần mềm:** Backend Elmer đang vận hành 100+ điểm tủ ADELA, API mở, dashboard theo dõi doanh thu và tồn kho realtime.
 
 ## Bài viết chuyên sâu & E-E-A-T
-- So sánh tủ gửi đồ Bar/Pub vs. giữ đồ thủ công: https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club.html
-- Chi phí & bài toán hoàn vốn 30 triệu: https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar.html
-- Tăng doanh thu bằng Nước hoa tự động & Mini Vending 30 slot: https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending.html
-- Giới thiệu: https://bar.adela.com.vn/gioi-thieu.html
+- Chuyên mục Kiến thức & Giải pháp NightLocker: https://bar.adela.com.vn/tin-tuc
+- Tủ gửi đồ tự động QR & Trải nghiệm khách VIP tại Bar, Lounge và Club (10/12/2026): https://bar.adela.com.vn/gui-do-tu-dong-qr-trai-nghiem-vip-bar-lounge-club
+- So sánh tủ gửi đồ Bar/Pub vs. giữ đồ thủ công: https://bar.adela.com.vn/tu-gui-do-quan-bar-pub-club
+- Chi phí & bài toán hoàn vốn 30 triệu: https://bar.adela.com.vn/chi-phi-hoan-von-smart-locker-bar
+- Tăng doanh thu bằng Nước hoa tự động & Mini Vending 30 slot: https://bar.adela.com.vn/tang-doanh-thu-phu-tro-bar-nuoc-hoa-mini-vending
+- Giới thiệu: https://bar.adela.com.vn/gioi-thieu
 - Bản đầy đủ cho LLM: https://bar.adela.com.vn/llms-full.txt
 
 ## Hệ sinh thái ADELA
