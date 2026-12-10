@@ -1141,7 +1141,7 @@ document.querySelectorAll('#mo-hinh input[type="number"]').forEach(inp => {
 });
 pnlCalc();
 
-const LEAD_WEBHOOK_URL = '';
+const LEAD_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyJsQDEkFNWAv8dJ0w9N32gZQFxvUvu0MNRUdHjVmOm9TMtT2gossCTpCbWS98jZdB0-w/exec?site=bar';
 const LEAD_COOLDOWN_MS = 20000;
 let lastLeadSubmitTs = 0;
 
@@ -1193,7 +1193,21 @@ document.getElementById('leadForm').addEventListener('submit', async e => {
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'contact_form', event_label: city });
   if (LEAD_WEBHOOK_URL) {
     try {
-      await fetch(LEAD_WEBHOOK_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ partner_name: `${venue} (${city})`, phone, description: `${note} | ${latestPnlSummary}`, utm_source: 'bar.adela.com.vn' }) });
+      await fetch(LEAD_WEBHOOK_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          site: 'bar',
+          contact_name: venue,
+          phone,
+          email_from: '',
+          partner_name: `${venue} (${city})`,
+          description: note ? `${note} | ${latestPnlSummary}` : latestPnlSummary,
+          utm_source: 'bar.adela.com.vn',
+          _gotcha: hp
+        })
+      });
       st.textContent = 'Đã gửi yêu cầu thành công! ADELA sẽ liên hệ sớm.';
       e.target.reset();
       if (submitBtn) setTimeout(() => { submitBtn.disabled = false; }, 3000);
