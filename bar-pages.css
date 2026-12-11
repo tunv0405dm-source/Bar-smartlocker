@@ -131,6 +131,14 @@ h1 {
 }
 .cta-strip h3 { font-family: var(--serif); font-size: 22px; color: var(--ink); margin: 0 0 6px; }
 .cta-strip p { margin: 0; font-size: 14.5px; color: var(--ink-soft); max-width: 540px; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn-ghost-brass {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  border: 1px solid var(--brass-line); background: rgba(214, 184, 132, 0.08);
+  color: var(--brass-hi) !important; text-decoration: none !important;
+}
+.btn-ghost-brass:hover { border-color: var(--brass); background: rgba(214, 184, 132, 0.16); }
 
 .faq-list { display: flex; flex-direction: column; gap: 10px; margin: 18px 0 36px; }
 .faq-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }

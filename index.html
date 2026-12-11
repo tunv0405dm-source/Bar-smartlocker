@@ -593,10 +593,38 @@ section { padding: 76px 0; }
   font-size: 13px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums;
 }
 
-.mini-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
-.mk-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 11px 13px; }
-.mk-box span { display: block; font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-.mk-box strong { font-size: 16px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.mini-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 16px; }
+.mk-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px; }
+.mk-box span { display: block; font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.mk-box strong { font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.mk-box strong.pos { color: var(--emerald); }
+.mk-box strong.gold { color: var(--brass-hi); }
+
+.guest-bar {
+  display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 10px;
+  margin-bottom: 14px; align-items: stretch;
+}
+.guest-slider-box {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+}
+.guest-slider-top {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;
+}
+.guest-slider-top label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.guest-slider-top strong { font-size: 13px; color: var(--brass-hi); font-variant-numeric: tabular-nums; }
+.guest-slider-box input[type="range"] { width: 100%; accent-color: var(--brass); cursor: pointer; }
+.staff-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 8px 11px; }
+.staff-box label { display: block; font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+.staff-box select { width: 100%; background: transparent; border: none; outline: none; color: var(--emerald); font-size: 13.5px; font-weight: 600; cursor: pointer; }
+.staff-box select option { background: #141210; color: var(--ink); }
+
+.calc-cta-bar {
+  margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.calc-prefill-btn { width: 100%; }
+.calc-cta-hint { font-size: 12px; color: var(--muted); text-align: center; }
+.lf-input.prefill-glow { border-color: var(--brass); box-shadow: 0 0 0 2px rgba(214,184,132,0.22); }
 
 .mix-bar { height: 7px; border-radius: 999px; background: var(--bg-elev); overflow: hidden; display: flex; margin-bottom: 8px; }
 .mix-s { background: var(--brass); transition: width 0.3s; }
@@ -694,9 +722,10 @@ section { padding: 76px 0; }
   section { padding: 54px 0; }
   .hero { min-height: 76vh; padding: 52px 0 36px; }
   .header-actions .btn { display: none; }
-  .hero-bar, .photo-grid-4, .kpi-quad, .preset-bar, .mini-kpis, .input-grid, .steps-strip, .guides-strip, .lf-row {
+  .hero-bar, .photo-grid-4, .kpi-quad, .preset-bar, .guest-bar, .input-grid, .steps-strip, .guides-strip, .lf-row {
     grid-template-columns: 1fr;
   }
+  .mini-kpis { grid-template-columns: repeat(2, 1fr); }
   .hero-bar { grid-template-columns: repeat(2, 1fr); padding: 16px; }
   .bento-wide { aspect-ratio: 4 / 3; }
   .hero-kpi-top { flex-direction: column; align-items: flex-start; }
@@ -899,23 +928,44 @@ section { padding: 76px 0; }
         </aside>
 
         <div class="calc-card">
-          <div class="preset-bar" role="group" aria-label="Chọn quy mô bar">
-            <button type="button" class="preset-btn" data-preset="small"><strong>Lounge nhỏ</strong><span>2 lượt/ô · 26 đêm</span></button>
-            <button type="button" class="preset-btn active" data-preset="medium"><strong>Cocktail Bar</strong><span>3 lượt/ô · Phổ biến</span></button>
-            <button type="button" class="preset-btn" data-preset="large"><strong>Club / Bar lớn</strong><span>4 lượt/ô · Đông khách</span></button>
+          <div class="preset-bar" role="group" aria-label="Chọn mô hình quán">
+            <button type="button" class="preset-btn" data-preset="small"><strong>Hidden Bar</strong><span>~80 khách/tối · 26 đêm</span></button>
+            <button type="button" class="preset-btn active" data-preset="medium"><strong>Cocktail Lounge</strong><span>~140 khách/tối · Phổ biến</span></button>
+            <button type="button" class="preset-btn" data-preset="large"><strong>Bar / Club lớn</strong><span>~260 khách/tối · Đông khách</span></button>
+          </div>
+
+          <div class="guest-bar">
+            <div class="guest-slider-box">
+              <div class="guest-slider-top">
+                <label for="iGuests">Lượt khách mỗi tối</label>
+                <strong id="guestVal">140 khách/tối</strong>
+              </div>
+              <input type="range" id="iGuests" min="40" max="400" step="10" value="140">
+            </div>
+            <div class="staff-box">
+              <label for="iStaff">Tiết kiệm nhân sự</label>
+              <select id="iStaff" aria-label="Chi phí nhân sự giữ đồ tiết kiệm mỗi tháng">
+                <option value="0">0 đ (không thuê)</option>
+                <option value="8000000">8 triệu / tháng</option>
+                <option value="10000000" selected>10 triệu / tháng</option>
+                <option value="12000000">12 triệu / tháng</option>
+                <option value="15000000">15 triệu / tháng</option>
+              </select>
+            </div>
           </div>
 
           <div class="hero-kpi-top">
             <div>
-              <div class="hk-lbl">Lợi nhuận ròng ước tính / tháng</div>
+              <div class="hk-lbl">Lợi nhuận ròng phụ trợ / tháng</div>
               <div class="hk-val" id="r4">—</div>
             </div>
-            <div class="payback-pill" id="r5">Hoàn vốn: —</div>
+            <div class="payback-pill" id="r5">Hoàn vốn 30tr: —</div>
           </div>
 
           <div class="mini-kpis">
-            <div class="mk-box"><span>Doanh thu thô</span><strong id="r1">—</strong></div>
-            <div class="mk-box"><span>Lợi nhuận gộp</span><strong id="r2">—</strong></div>
+            <div class="mk-box"><span>DT phụ trợ</span><strong id="r1">—</strong></div>
+            <div class="mk-box"><span>Tiết kiệm NS</span><strong class="pos" id="rStaff">—</strong></div>
+            <div class="mk-box"><span>Tổng lợi ích</span><strong class="gold" id="r2">—</strong></div>
             <div class="mk-box"><span>Phí cổng QR</span><strong id="r3">—</strong></div>
           </div>
 
@@ -959,6 +1009,11 @@ section { padding: 76px 0; }
               <div class="field"><label for="i11">Lần xịt/tháng</label><input type="number" id="i11" value="250" min="0" max="50000" step="10"></div>
             </div>
             <input type="hidden" id="i8" value="100"><input type="hidden" id="i9" value="0.4">
+          </div>
+
+          <div class="calc-cta-bar">
+            <button type="button" class="btn btn-brass calc-prefill-btn" id="prefillLeadBtn">Nhận đề xuất &amp; báo giá cấu hình này →</button>
+            <div class="calc-cta-hint">1 chạm tự điền cấu hình P&amp;L vào form nhận báo giá 30 triệu bên dưới</div>
           </div>
         </div>
       </div>
@@ -1084,12 +1139,33 @@ if (menuToggle && navLinks) {
 }
 
 const PRESETS = {
-  small:  { i1: 30000, i2: 2, i3: 26, i4: 20000, i5: 50000, i6: 100, i7: 500000, i10: 20000, i11: 150 },
-  medium: { i1: 30000, i2: 3, i3: 26, i4: 20000, i5: 50000, i6: 180, i7: 500000, i10: 20000, i11: 250 },
-  large:  { i1: 40000, i2: 4, i3: 26, i4: 20000, i5: 55000, i6: 320, i7: 600000, i10: 25000, i11: 420 }
+  small:  { label: 'Hidden Bar',      guests: 80,  staff: 8000000,  i1: 30000, i2: 2, i3: 26, i4: 20000, i5: 50000, i6: 100, i7: 500000, i10: 20000, i11: 150 },
+  medium: { label: 'Cocktail Lounge', guests: 140, staff: 10000000, i1: 30000, i2: 3, i3: 26, i4: 20000, i5: 50000, i6: 180, i7: 500000, i10: 20000, i11: 250 },
+  large:  { label: 'Bar / Club lớn',  guests: 260, staff: 12000000, i1: 40000, i2: 4, i3: 26, i4: 20000, i5: 55000, i6: 320, i7: 600000, i10: 25000, i11: 420 }
 };
 
+let activePresetKey = 'medium';
 let latestPnlSummary = '';
+let latestPrefillNote = '';
+let latestNetVnd = 0;
+let latestStaffVnd = 10000000;
+let calcTrackTimer = null;
+
+function trackCalcInteract(interactionType) {
+  if (typeof gtag !== 'function') return;
+  clearTimeout(calcTrackTimer);
+  calcTrackTimer = setTimeout(() => {
+    const guests = parseInt(document.getElementById('iGuests')?.value || '140', 10) || 140;
+    gtag('event', 'calculator_interact', {
+      event_category: 'pnl_simulator',
+      interaction_type: interactionType,
+      preset: activePresetKey,
+      guests_per_night: guests,
+      monthly_net_vnd: Math.round(latestNetVnd)
+    });
+  }, 800);
+}
+
 function fmtVnd(n) {
   if (Math.abs(n) >= 1000000) return (n / 1000000).toFixed(1).replace('.', ',') + ' triệu';
   if (Math.abs(n) >= 1000) return Math.round(n / 1000) + 'k';
@@ -1098,6 +1174,8 @@ function fmtVnd(n) {
 
 function pnlCalc() {
   const v = id => Math.max(0, parseFloat(document.getElementById(id).value) || 0);
+  const guests = Math.max(20, parseInt(document.getElementById('iGuests')?.value || '140', 10) || 140);
+  const staffSaved = Math.max(0, parseFloat(document.getElementById('iStaff')?.value || '0') || 0);
   const sTx = 6 * v('i2') * v('i3'), sRev = sTx * v('i1');
   const vQty = v('i6'), vRev = v('i5') * vQty, vProfit = (v('i5') - v('i4')) * vQty;
   const shots = (v('i8') || 100) / (v('i9') || 0.4);
@@ -1107,7 +1185,10 @@ function pnlCalc() {
   const gross = sRev + vProfit + pProfit;
   const fee = Math.max(totalRev * 0.005, (sTx + vQty + pQty) * 900);
   const net = gross - fee;
+  const totalBenefit = net + staffSaved;
   const payback = net > 0 ? 30000000 / net : null;
+  latestNetVnd = net;
+  latestStaffVnd = staffSaved;
 
   const pS = totalRev > 0 ? (sRev / totalRev) * 100 : 34;
   const pV = totalRev > 0 ? (vRev / totalRev) * 100 : 33;
@@ -1119,42 +1200,136 @@ function pnlCalc() {
   document.getElementById('leg-v').textContent = Math.round(pV) + '%';
   document.getElementById('leg-p').textContent = Math.round(pP) + '%';
 
+  const gLabel = document.getElementById('guestVal');
+  if (gLabel) gLabel.textContent = guests + ' khách/tối';
   document.getElementById('r1').textContent = fmtVnd(totalRev) + ' đ';
-  document.getElementById('r2').textContent = fmtVnd(gross) + ' đ';
+  const rStaffEl = document.getElementById('rStaff');
+  if (rStaffEl) rStaffEl.textContent = staffSaved > 0 ? '+' + fmtVnd(staffSaved) : '0 đ';
+  document.getElementById('r2').textContent = fmtVnd(totalBenefit) + ' đ';
   document.getElementById('r3').textContent = '−' + fmtVnd(fee) + ' đ';
   document.getElementById('r4').textContent = net > 0 ? fmtVnd(net) + ' đ' : '0 đ';
-  document.getElementById('r5').textContent = payback
-    ? `Hoàn vốn ~${payback < 1 ? '1' : payback.toFixed(1).replace('.0','').replace('.',',')} tháng`
-    : 'Chưa hòa vốn';
+  const pbStr = payback ? `~${payback < 1 ? '1' : payback.toFixed(1).replace('.0','').replace('.',',')} tháng` : 'Chưa hòa vốn';
+  document.getElementById('r5').textContent = payback ? `Hoàn vốn 30tr: ${pbStr}` : 'Chưa hòa vốn';
 
-  latestPnlSummary = `DT: ${fmtVnd(totalRev)} đ | LN ròng: ${fmtVnd(net)} đ/tháng | Hoàn vốn: ~${payback ? payback.toFixed(1) : 'N/A'} tháng`;
+  const modelName = PRESETS[activePresetKey] ? PRESETS[activePresetKey].label : 'Tùy chỉnh';
+  latestPnlSummary = `${modelName} (${guests} khách/tối) | DT: ${fmtVnd(totalRev)} | LN ròng: ${fmtVnd(net)}/th | Tiết kiệm NS: ${fmtVnd(staffSaved)}/th | Hoàn vốn: ${pbStr}`;
+  latestPrefillNote = `Cấu hình ${modelName} (~${guests} khách/tối): DT phụ trợ ${fmtVnd(totalRev)}/th, tiết kiệm nhân sự ${fmtVnd(staffSaved)}/th, hoàn vốn 30tr ${pbStr}. Cần khảo sát lắp tủ NightLocker 8 ô.`.slice(0, 300);
+}
+
+function applyPreset(key, track) {
+  const data = PRESETS[key];
+  if (!data) return;
+  activePresetKey = key;
+  document.querySelectorAll('.preset-btn').forEach(b => b.classList.toggle('active', b.dataset.preset === key));
+  ['i1','i2','i3','i4','i5','i6','i7','i10','i11'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = data[id];
+  });
+  const gEl = document.getElementById('iGuests');
+  if (gEl) gEl.value = data.guests;
+  const sEl = document.getElementById('iStaff');
+  if (sEl) sEl.value = String(data.staff);
+  pnlCalc();
+  if (track) {
+    if (typeof gtag === 'function') gtag('event', 'pnl_preset_select', { preset: key });
+    trackCalcInteract('preset_select');
+  }
 }
 
 document.querySelectorAll('.preset-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const data = PRESETS[btn.dataset.preset];
-    if (!data) return;
-    document.querySelectorAll('.preset-btn').forEach(b => b.classList.toggle('active', b === btn));
-    Object.entries(data).forEach(([id, val]) => { const el = document.getElementById(id); if (el) el.value = val; });
-    pnlCalc();
-    if (typeof gtag === 'function') gtag('event', 'pnl_preset_select', { preset: btn.dataset.preset });
-  });
+  btn.addEventListener('click', () => applyPreset(btn.dataset.preset, true));
 });
+
+const guestsSlider = document.getElementById('iGuests');
+if (guestsSlider) {
+  guestsSlider.addEventListener('input', () => {
+    const g = parseInt(guestsSlider.value, 10) || 140;
+    const nights = Math.max(1, parseFloat(document.getElementById('i3').value) || 26);
+    activePresetKey = g <= 100 ? 'small' : (g >= 220 ? 'large' : 'medium');
+    document.querySelectorAll('.preset-btn').forEach(b => b.classList.toggle('active', b.dataset.preset === activePresetKey));
+    document.getElementById('i2').value = Math.max(1, Math.round((g * 0.13 / 6) * 2) / 2);
+    document.getElementById('i6').value = Math.max(30, Math.round((g * 0.048 * nights) / 10) * 10);
+    document.getElementById('i11').value = Math.max(50, Math.round((g * 0.068 * nights) / 10) * 10);
+    pnlCalc();
+    trackCalcInteract('guests_slider');
+  });
+}
+
+const staffSelect = document.getElementById('iStaff');
+if (staffSelect) {
+  staffSelect.addEventListener('change', () => {
+    pnlCalc();
+    trackCalcInteract('staff_saving_select');
+  });
+}
 
 document.querySelectorAll('.calc-tab').forEach(tab => {
   tab.addEventListener('click', () => {
     document.querySelectorAll('.calc-tab').forEach(t => t.classList.toggle('active', t === tab));
     document.querySelectorAll('.calc-pane').forEach(p => p.classList.toggle('active', p.id === tab.dataset.pane));
+    trackCalcInteract('tab_switch_' + tab.dataset.pane);
   });
 });
 
 document.querySelectorAll('#mo-hinh input[type="number"]').forEach(inp => {
   inp.addEventListener('input', () => {
+    activePresetKey = 'custom';
     document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
     pnlCalc();
+    trackCalcInteract('manual_input');
   });
 });
+
+function prefillLeadFromCalc(sourceTag, shouldScroll) {
+  const noteEl = document.getElementById('fNote');
+  const statusEl = document.getElementById('lfStatus');
+  const venueEl = document.getElementById('fVenue');
+  if (noteEl) {
+    noteEl.value = latestPrefillNote;
+    noteEl.classList.add('prefill-glow');
+    setTimeout(() => noteEl.classList.remove('prefill-glow'), 2400);
+  }
+  if (statusEl) {
+    statusEl.textContent = 'Đã điền sẵn cấu hình P&L vào ô ghi chú — nhập tên quán & SĐT để nhận báo giá ngay.';
+  }
+  if (shouldScroll) {
+    const target = document.getElementById('lien-he');
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (venueEl) setTimeout(() => venueEl.focus({ preventScroll: true }), 450);
+  }
+  if (typeof gtag === 'function') {
+    const guests = parseInt(document.getElementById('iGuests')?.value || '140', 10) || 140;
+    gtag('event', 'cta_prefill_lead', {
+      event_category: 'pnl_simulator',
+      source: sourceTag || 'calc_cta',
+      preset: activePresetKey,
+      guests_per_night: guests,
+      monthly_net_vnd: Math.round(latestNetVnd),
+      staff_saved_vnd: Math.round(latestStaffVnd)
+    });
+  }
+}
+
+const prefillBtn = document.getElementById('prefillLeadBtn');
+if (prefillBtn) {
+  prefillBtn.addEventListener('click', () => prefillLeadFromCalc('calc_cta', true));
+}
+
 pnlCalc();
+
+(function handleSafeQueryParams() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const p = (params.get('preset') || '').trim().toLowerCase();
+    if (p === 'small' || p === 'medium' || p === 'large') {
+      applyPreset(p, false);
+    }
+    const rawFrom = (params.get('from') || '').replace(/[^a-z0-9\-_]/gi, '').slice(0, 48);
+    if (params.get('prefill') === '1') {
+      prefillLeadFromCalc(rawFrom || 'article_cta', false);
+    }
+  } catch (_) {}
+})();
 
 const LEAD_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyJsQDEkFNWAv8dJ0w9N32gZQFxvUvu0MNRUdHjVmOm9TMtT2gossCTpCbWS98jZdB0-w/exec?site=bar';
 const LEAD_COOLDOWN_MS = 20000;
