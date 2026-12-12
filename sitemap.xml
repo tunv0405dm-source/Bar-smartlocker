@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bar.adela.com.vn/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://bar.adela.com.vn/hero-nightlocker-bar.webp</image:loc><image:title>Tủ NightLocker ADELA sảnh cocktail bar</image:title></image:image>
@@ -16,9 +16,16 @@
   </url>
   <url>
     <loc>https://bar.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://bar.adela.com.vn/tieu-chuan-an-ninh-bao-quan-tui-xach-ao-vest-vip-bar-club</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://bar.adela.com.vn/visual-vip-bag-coat-security.webp</image:loc><image:title>Ngăn tủ Smart Locker NightLocker bảo quản áo vest và túi xách hàng hiệu khách VIP</image:title></image:image>
   </url>
   <url>
     <loc>https://bar.adela.com.vn/chi-phi-thue-nhan-su-giu-do-quan-bar-vs-smart-locker-qr</loc>
